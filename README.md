@@ -47,14 +47,6 @@ tools        docker · git · linux · vercel · figma · mapbox
 
 <br>
 
-### Stats
-
-<div align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=huscse&show_icons=true&hide_border=true&hide_title=true&bg_color=0d1117&icon_color=4c6ef5&text_color=6b7280&ring_color=4c6ef5&include_all_commits=true&count_private=true" height="150" />
-</div>
-
-<br>
-
 ---
 
 <div align="center">
