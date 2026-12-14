@@ -50,5 +50,5 @@ tools        docker · git · linux · vercel · figma · mapbox
 ---
 
 <div align="center">
-<samp>let's build something together</samp>
+<samp>cookies</samp>
 </div>
